@@ -8,7 +8,7 @@ engineers often do not understand that you can not augment medical images in cer
 without the resulting image taking on a different clinical meaning. On the other hand, many medical professionals lack coding skills.
 While using the library obviously requires code, it turns some complex code maneuvers into single functions, or in the lingo 'high-level APIs.' 
 
-Documentation is partly finished but improving. 
+The entire project will soon get a conda based version (if we can make it). DOcumentation is best to build on command. Please see the notes [here](https://github.com/drcandacemakedamoore/cleanX/wiki/Documentation-resources)
 
 If you have ideas or comments on the library you can open a ticket and/or email (doctormakeda@gmail.com).
 
