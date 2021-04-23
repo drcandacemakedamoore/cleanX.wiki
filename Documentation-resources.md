@@ -7,4 +7,4 @@ python setup.py apidoc
 
 python setup.py build_sphinx
 
-The documentation will be generated in ./build/sphinx/html directory. Documentation is constantly under revision. A static html older version of the documentation is kept [here](https://github.com/drcandacemakedamoore/cleanX/tree/main/static_documentation). 
+The documentation will be generated in ./build/sphinx/html directory. Documentation is constantly under revision as we add new functions. 
