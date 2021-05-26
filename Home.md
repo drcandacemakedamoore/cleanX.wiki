@@ -8,7 +8,7 @@ engineers often do not understand that you can not augment medical images in cer
 without the resulting image taking on a different clinical meaning. On the other hand, many medical professionals lack coding skills.
 While using the library obviously requires code, it turns some complex code maneuvers into single functions, or in the lingo 'high-level APIs.' 
 
-In order to make the library even more useful, we are working on a no-code workflow in addition to adding functions. 
+In order to make the library even more useful, we are working on a no-code workflow in addition to adding functions. For a demo of a possible workflow with code go to the workflow_demo folder, and examine the notebook within.
 
 The project has a conda based version. Documentation is best to build on command. Please see the notes [here.](https://github.com/drcandacemakedamoore/cleanX/wiki/Documentation-resources)
 
