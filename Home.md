@@ -1,6 +1,6 @@
 Welcome to the cleanX wiki!
 
-cleanX is a Python library that is meant to help people do data cleaning of large sets of radiology X-rays. Functions for exploratory data analysis, data cleaning, and augmentation are included.
+cleanX is a Python library that is meant to help people do data cleaning and preparation of large sets of radiology images. Functions for exploratory data analysis, data cleaning, normalization and augmentation are included.
 The library began in April 2021. 
 
 The library hopes to help overcome certain misunderstandings between medical professionals and engineers. For example,
