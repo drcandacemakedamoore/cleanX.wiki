@@ -6,7 +6,7 @@ The library began in April 2021.
 The library hopes to help overcome certain misunderstandings between medical professionals and engineers. For example,
 engineers often do not understand that you can not augment medical images in certain ways, as you would the image of a cat,
 without the resulting image taking on a different clinical meaning. On the other hand, many medical professionals lack coding skills.
-While using the library obviously requires code, it turns some complex code maneuvers into single functions, or in the lingo 'high-level APIs.' 
+While using the library obviously requires code, it turns some complex code maneuvers into single functions, or in the lingo 'high-level APIs' and in many cases also implements classes to ease implementing the functionality. 
 
 In order to make the library even more useful, we are working on a no-code workflow in addition to adding functions. For a demo of a possible workflow with code go to the workflow_demo folder and examine the notebook within. The demo workflow is implemented without classes so data analysts and people with limited coding skills can use it. For more advanced programmers who would want to implement a workflow many times, classes are provided. 
 
