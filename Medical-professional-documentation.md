@@ -2,8 +2,7 @@ This is the present home of documentation for medical professionals. From here y
 This page is under construction.
 
 Introduction¶
-
-cleanX is a package meant to ease the preparation of data for machine learning or other algorithms created with some types of radiology imaging data.
+  cleanX is a package meant to ease the preparation of data for machine learning or other algorithms created with some types of radiology imaging data.
 
 Workflow¶
 
