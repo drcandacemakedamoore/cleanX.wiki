@@ -1,5 +1,4 @@
 This is the present home of documentation **for medical professionals** who do not spend most of their time coding. From here you can link to our [Jupyter notebook](https://github.com/drcandacemakedamoore/cleanX/blob/main/workflow_demo/classes_workflow.ipynb) which shows some basic functionality. 
-This page is under construction.
 
 **Introduction** 
 
