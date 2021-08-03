@@ -11,4 +11,4 @@ python setup.py build_sphinx
 
 The documentation will be generated in ./build/sphinx/html directory. Documentation is constantly under revision as we add new functions. 
 
-Documentation specifically for medical professionals is available presently on the Wiki. 
+Documentation specifically for medical professionals is available presently on the Wiki at [medical professional documentation](https://github.com/drcandacemakedamoore/cleanX/wiki/Medical-professional-documentation). 
