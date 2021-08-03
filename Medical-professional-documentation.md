@@ -4,7 +4,9 @@ This is the present home of documentation **for medical professionals** who do n
 
 cleanX is a package meant to ease the preparation of data for machine learning or other algorithms created with some types of radiology imaging data. The package was developed specifically for chest X-rays, however, some of the functionality can be used with other types of data. For example, the data_processing module can be used with many types of tabular data for radiology or even other areas. 
 
-Programmers have a saying "garbage in, garbage out". If we apply this saying here it means if you feed a machine learning algorithm incorrect and/or mislabeled data, you should expect incorrect outputs (the algorithm will not work as desired). Therefore the work of radiologists and allied professionals is critical in creating machine learning algorithms for the field. At the present state of the art datasets often include over 100,000 images. The task of reading this many images can be aided by using a tool such as cleanX. It will not only automatically reveal some questionable images, but also reveal images that are problematic for computer vision programs e.g. inverted or upside-down images that a human reader can read easily. It is also made so it can extract and clean the metadata on the images.
+Programmers have a saying "garbage in, garbage out". If we apply this saying here it means if you feed a machine learning algorithm incorrect and/or mislabeled data, you should expect incorrect outputs (the algorithm will not work as desired). Therefore the work of radiologists and allied professionals is critical in creating machine learning algorithms for the field. At the present state of the art datasets often include over 100,000 images. The task of reading this many images can be aided by using a tool such as cleanX. It will not only automatically reveal some questionable images, but also reveal images that are problematic for computer vision programs e.g. inverted or upside-down images that a human reader can read easily. CleanX can also be used by anyone (even programmers( to get rid of images which obviously should not be in a dataset. There are public datasets of chest X-rays that contain occasional coronal CT slices, or other types of images. Such images should ideally be thrown out of a dataset before you begin reading. cleanX can help anyone with good vision accomplish this task. 
+
+cleanX is also made so it can extract and clean the metadata on the images.
 
 **Workflow**
 
@@ -16,3 +18,4 @@ cleanX workflow is made of three modules:
 
     Image_work
 
+To see some functionality of cleanX, it is suggested to run both notebooks in the [workflow demo ](https://github.com/drcandacemakedamoore/cleanX/blob/main/workflow_demo). If you do not have Jupyter notebooks, do not worry, we expect to add a Jupyter binder (a tool which will allow you to run these notebooks without having Jupyter installed) before the end of August.
