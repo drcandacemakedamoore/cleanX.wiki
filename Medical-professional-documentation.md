@@ -18,4 +18,4 @@ cleanX workflow is made of three modules:
 
     Image_work
 
-To see some functionality of cleanX, it is suggested to run both notebooks in the [workflow demo ](https://github.com/drcandacemakedamoore/cleanX/blob/main/workflow_demo). If you do not have Jupyter notebooks, do not worry, we expect to add a Jupyter binder (a tool which will allow you to run these notebooks without having Jupyter installed) before the end of August.
+To see some functionality of cleanX, it is suggested to run both notebooks in the [workflow demo ](https://github.com/drcandacemakedamoore/cleanX/blob/main/workflow_demo). If you do not have or know how to comfortably operate Jupyter notebooks, you can check out a [video demo (linked)](https://youtu.be/jaX5tXmiWrQ) 
