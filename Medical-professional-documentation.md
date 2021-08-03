@@ -22,4 +22,3 @@ To see some functionality of cleanX, it is suggested to run both notebooks in th
 
 
 ![image linked to video](https://raw.githubusercontent.com/drcandacemakedamoore/cleanX/main/test/cleanXpic.png)
-(https://www.youtube.com/embed/7WPf5KFtYi8)
