@@ -1,4 +1,4 @@
-This is the present home of documentation **for medical professionals** who do not spend most of their time coding. From here you can link to our [Jupyter notebook](https://github.com/drcandacemakedamoore/cleanX/blob/main/workflow_demo/classes_workflow.ipynb) which shows some basic functionality. 
+This is the present home of documentation **for medical professionals** who do not spend most of their time coding. From here you can link to our [Jupyter notebook](https://github.com/drcandacemakedamoore/cleanX/blob/main/workflow_demo/classes_workflow.ipynb) or  [video demo (linked)](https://youtu.be/jaX5tXmiWrQ) which shows some basic functionality. 
 
 **Introduction** 
 
@@ -18,7 +18,7 @@ cleanX workflow is made of three modules:
 
     Image_work
 
-To see some functionality of cleanX, it is suggested to run both notebooks in the [workflow demo ](https://github.com/drcandacemakedamoore/cleanX/blob/main/workflow_demo). If you do not have or know how to comfortably operate Jupyter notebooks, you can check out a [video demo (linked)](https://youtu.be/jaX5tXmiWrQ) 
+To see some functionality of cleanX, it is suggested to run **both** notebooks in the [workflow demo ](https://github.com/drcandacemakedamoore/cleanX/blob/main/workflow_demo). If you do not have or know how to comfortably operate Jupyter notebooks, you can check out a [video demo (linked)](https://youtu.be/jaX5tXmiWrQ) 
 
 
 ![image linked to video](https://raw.githubusercontent.com/drcandacemakedamoore/cleanX/main/test/cleanXpic.png)
