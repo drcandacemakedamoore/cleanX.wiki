@@ -13,7 +13,7 @@ In order to make the library even more useful, we are working on a no-code workf
 
 For a demo of a possible workflow with code go to the workflow_demo folder and examine the notebook within. The demo workflow is implemented without classes so data analysts and people with limited coding skills can use it. For more advanced programmers who would want to implement a workflow many times, classes are provided. 
 
-The project has a conda based version. Documentation is best to build on command. Please see the notes [here.](https://github.com/drcandacemakedamoore/cleanX/wiki/Documentation-resources)
+The project has a conda based version. Documentation is best to build on command. Please see the notes [here](https://github.com/drcandacemakedamoore/cleanX/blob/main/CONTRIBUTING.md)
 
 If you have ideas or comments on the library you can open a ticket and/or email (doctormakeda@gmail.com).
 
