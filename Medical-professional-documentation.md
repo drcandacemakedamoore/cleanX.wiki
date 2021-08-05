@@ -6,7 +6,7 @@ cleanX is a package meant to ease the preparation of data for machine learning o
 
 Programmers have a saying "garbage in, garbage out". If we apply this saying here it means if you feed a machine learning algorithm incorrect and/or mislabeled data, you should expect incorrect outputs (the algorithm will not work as desired). Therefore the work of radiologists and allied professionals is critical in creating machine learning algorithms for the field. At the present state of the art datasets often include over 100,000 images. The task of reading this many images can be aided by using a tool such as cleanX. It will not only automatically reveal some questionable images, but also reveal images that are problematic for computer vision programs e.g. inverted or upside-down images that a human reader can read easily. CleanX can also be used by anyone (even programmers( to get rid of images which obviously should not be in a dataset. There are public datasets of chest X-rays that contain occasional coronal CT slices, or other types of images. Such images should ideally be thrown out of a dataset before you begin reading. cleanX can help anyone with good vision accomplish this task. 
 
-cleanX is also made so it can extract and clean the metadata on the images.
+cleanX is also made so it can extract and clean the metadata on the images. But if you are an imaging professional not very thrilled about coding, but still want to make a substantial contribution to a machine learning project, then data curation is one of the most important tasks you can help with. We have a video that shows how cleanX can help with some of these tasks. [video for non-coders demo (linked)](https://youtu.be/-XemQkJA_kg) 
 
 **Workflow**
 
@@ -18,7 +18,7 @@ cleanX workflow is made of three modules:
 
     Image_work
 
-To see some functionality of cleanX, it is suggested to run **both** notebooks in the [workflow demo ](https://github.com/drcandacemakedamoore/cleanX/blob/main/workflow_demo). If you do not have or know how to comfortably operate Jupyter notebooks, you can check out a [video demo (linked)](https://youtu.be/jaX5tXmiWrQ) 
+To see some functionality of cleanX, it is suggested to run **both** notebooks in the [workflow demo ](https://github.com/drcandacemakedamoore/cleanX/blob/main/workflow_demo). If you do not have or know how to comfortably operate Jupyter notebooks, you can check out our videos [video demo (linked)](https://youtu.be/jaX5tXmiWrQ) and [video for non-coders demo (linked)](https://youtu.be/-XemQkJA_kg) 
 
 
 ![image linked to video](https://raw.githubusercontent.com/drcandacemakedamoore/cleanX/main/test/cleanXpic.png)
