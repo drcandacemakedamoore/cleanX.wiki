@@ -22,3 +22,7 @@ To see some functionality of cleanX, it is suggested to run **both** notebooks i
 
 
 ![image linked to video](https://raw.githubusercontent.com/drcandacemakedamoore/cleanX/main/test/cleanXpic.png)
+
+What makes cleanX different and/or important?
+
+Much research about biomedical imaging relies on a combination of proprietary technology and in-house code that is not shared with other institutions. Such a structure stymies cooperation, and locks out institutions without great amounts of capital. It is often these poorer institutions e.g. hospitals in nations with very few radiologists, that would benefit the most from AI. Unfortunately, research algorithmsmade on images from brand new machines may or may not easily translate. CleanX is an open-source solution designed to be used freely everywhere. Some algorithms in machine learning are essentially solved problems, but what is not solved is how a broader group of people and institutions can get or create appropriate datasets to power these algorithms.
