@@ -13,7 +13,12 @@ In order to make the library even more useful, we are working on a no-code workf
 
 For a demo of a possible workflow with code go to the workflow_demo folder and examine the notebook within. The demo workflow is implemented without classes so data analysts and people with limited coding skills can use it. For more advanced programmers who would want to implement a workflow many times, classes are provided. 
 
-The project has a conda based version. Documentation is best to build on command. Please see the notes [here](https://github.com/drcandacemakedamoore/cleanX/blob/main/CONTRIBUTING.md)
+The project has a conda based version. Documentation can be build on command. Please see the notes [here](https://github.com/drcandacemakedamoore/cleanX/blob/main/CONTRIBUTING.md)
+
+**Special note for old-school doctors**: You may wonder why we chose to work with .jpg and .csv files when most doctors are mare familiar with DICOMs and Excel files i.e. xlsx. Among the reasons are the following: 
+> * by using jpg files instead of whole DICOMs you can avoid touching a lot of metadata which can be a problem in terms of anonymization of data
+> * big data is not handled all that well by Microsoft Excel, for example, if you have over 1,048,576 rows ([according to Microsoft](https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3)) you have a problem. For a reference point, if you took certain Chest-Xray datasets on Kaggle and added 3 augmentations to each image (with a new row in an Excel file for each), you would have a run out of rows...
+> * by using csv we are being inclusive of people who do not have access to Microsoft products and still providing a file that can be opened in Excel
 
 If you have ideas or comments on the library you can open a ticket and/or email (doctormakeda@gmail.com).
 
