@@ -29,10 +29,10 @@ Much research about biomedical imaging relies on a combination of proprietary te
 
 Special note for "old-school" doctors: You may wonder why we chose to do most of our output work with .jpg and .csv files when most doctors are more familiar with DICOMs and Excel files i.e. xlsx. Among the reasons are the following:
 
-         > by using jpg files instead of whole DICOMs you can avoid touching a lot of metadata which can be a problem in terms of anonymization of data
+        *by using jpg files instead of whole DICOMs you can avoid touching a lot of metadata which can be a problem in terms of anonymization of data
 
->          big data is not handled all that well by Microsoft Excel, for example, if you have over 1,048,576 rows (according to Microsoft) you have a problem. For a reference point, if you took certain Chest-Xray datasets on Kaggle and added 3 augmentations to each image (with a new row in an Excel file for each), you would have a run out of rows...
+        *big data is not handled all that well by Microsoft Excel, for example, if you have over 1,048,576 rows (according to Microsoft) you have a problem. For a reference point, if you took certain Chest-Xray datasets on Kaggle and added 3 augmentations to each image (with a new row in an Excel file for each), you would have a run out of rows...
 
->         by using csv we are being inclusive of people who do not have access to Microsoft products and still providing a file that can be opened in Excel
+        *by using csv we are being inclusive of people who do not have access to Microsoft products and still providing a file that can be opened in Excel
 
 
