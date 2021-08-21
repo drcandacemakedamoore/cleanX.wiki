@@ -1,4 +1,4 @@
-This is the present home of documentation **for medical professionals** who do not spend most of their time coding. From here you can link to our [Jupyter notebook](https://github.com/drcandacemakedamoore/cleanX/blob/main/workflow_demo/for_medical_people.ipynb) specifically for medical professionals (one of a series of notebooks) or a special [video demo (linked)](https://youtu.be/EYnX4NgQqYw) which shows some basic functionality for people who bring expertise outside of coding. 
+This is the present home of documentation **for medical professionals** who do not spend most of their time coding. From here you can link to our [Jupyter notebook](https://github.com/drcandacemakedamoore/cleanX/blob/main/workflow_demo/for_medical_people.ipynb) specifically for medical professionals (one of a series of notebooks), [a brief introductory video](https://youtu.be/FRqb932u5bc) or a special [video demo (linked)](https://youtu.be/EYnX4NgQqYw) which shows some basic functionality for people who bring expertise outside of coding. 
 
 **Introduction** 
 
