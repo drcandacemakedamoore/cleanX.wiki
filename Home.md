@@ -20,5 +20,5 @@ The project has a conda based version. Documentation can be built on command. Pl
 > * big data is not handled all that well by Microsoft Excel, for example, if you have over 1,048,576 rows ([according to Microsoft](https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3)) you have a problem. For a reference point, if you took certain Chest-Xray datasets on Kaggle and added 3 augmentations to each image (with a new row in an Excel file for each), you would have a run out of rows...
 > * by using csv we are being inclusive of people who do not have access to Microsoft products and still providing a file that can be opened in Excel
 
-If you have ideas or comments on the library you can open a ticket and/or email (doctormakeda@gmail.com).
+If you have ideas or comments on the library you can open a ticket and/or go to the [discussions page](https://github.com/drcandacemakedamoore/cleanX/discussions/37).
 
