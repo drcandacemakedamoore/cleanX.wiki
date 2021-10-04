@@ -7,3 +7,5 @@ June 2021: installation script added
 July 2021: code split into three modules: dicom_processing, csv_processing and image work. New classes added in dicom_processing module to allow csv creation from metadata in addition to image extraction.  
 
 August 2021: journaling_pipeline.py was added to image_work module. This allows logging of the pipeline process. 
+
+October 2021: develop branch added, which now functions as most current combined version while main is for stable releases only in accordance with recommendations from JOSS
