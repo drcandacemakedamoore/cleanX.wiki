@@ -1,4 +1,6 @@
-This is the present home of documentation **for medical professionals** who do not spend most of their time coding. From here you can link to our [Jupyter notebook](https://github.com/drcandacemakedamoore/cleanX/blob/main/workflow_demo/for_medical_people.ipynb) specifically for medical professionals (one of a series of notebooks), [a brief introductory video](https://youtu.be/FRqb932u5bc) or a special [video demo (linked)](https://youtu.be/EYnX4NgQqYw) which shows some basic functionality for people who bring expertise outside of coding. 
+This is no longer the home of documentation **for medical professionals** who do not spend most of their time coding. The most current documentation for medical professionals is integrated with all the rest of documentation. If you are using the develop branch of the project, then we suggest generating it by hand or pulling the most current develop branch into your computer. The main branch documentation will be updated with the next release.
+
+From this legacy documentation here you can link to our [Jupyter notebook](https://github.com/drcandacemakedamoore/cleanX/blob/main/workflow_demo/for_medical_people.ipynb) specifically for medical professionals (one of a series of notebooks), [a brief introductory video](https://youtu.be/FRqb932u5bc) or a special [video demo (linked)](https://youtu.be/EYnX4NgQqYw) which shows some basic functionality for people who bring expertise outside of coding. 
 
 **Introduction** 
 
