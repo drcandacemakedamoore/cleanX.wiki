@@ -9,3 +9,5 @@ July 2021: code split into three modules: dicom_processing, csv_processing and i
 August 2021: journaling_pipeline.py was added to image_work module. This allows logging of the pipeline process. 
 
 October 2021: develop branch added, which now functions as most current combined version while main is for stable releases only in accordance with recommendations from JOSS
+
+November 2021: Several "steps" added to possible pipeline. Tee step (to branch the pipeline from sequential to parallel) is pending
