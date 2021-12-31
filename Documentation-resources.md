@@ -1,7 +1,7 @@
 
 Documentation for programmers and developers is online at https://drcandacemakedamoore.github.io/cleanX/
 
-Documentation specifically for medical professionals is available presently on the Wiki at [medical professional documentation](https://github.com/drcandacemakedamoore/cleanX/wiki/Medical-professional-documentation). 
+Documentation specifically for medical professionals is available presently inside the documentation for programmers. Legacy medical professional documentation is on the Wiki at [medical professional documentation](https://github.com/drcandacemakedamoore/cleanX/wiki/Medical-professional-documentation). 
 
 You can also build the programmer/developer documentation in the latest version by command.
 
