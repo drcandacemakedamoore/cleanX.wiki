@@ -12,4 +12,4 @@ October 2021: Develop branch added, which now functions as most current combined
 
 November 2021: Several "steps" added to possible pipeline. Tee step (to branch the pipeline from sequential to parallel) is pending.
 
-December 2021: Elimination of dependency PIL library (currently on develop branch only). Addition and testing of blind_quality_matrix function to test multiple parameters of image quality. Function tested on X-rays of the same phantom with varying mAs(radiation) and varying generation of image reconstruction algorithms to confirm it is correlated with actual image quality.
+December 2021: Elimination of dependency PIL library (currently on develop branch only). Addition and testing of blind_quality_matrix function to test multiple parameters of image quality. (Note: Function tested on X-rays of the same phantom with varying mAs(radiation) and varying generation of image reconstruction algorithms to confirm it is correlated with actual image quality.)
